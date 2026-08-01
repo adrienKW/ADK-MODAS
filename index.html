@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADK MODAS — Moda que acompanha você</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">FRETE GRÁTIS PARA COMPRAS ACIMA DE R$ 299 <span>•</span> ATÉ 6X SEM JUROS</div>
+  <header>
+    <button class="menu-btn" aria-label="Abrir menu">☰</button>
+    <a class="brand" href="#inicio">ADK MODAS<span>.</span></a>
+    <nav>
+      <a href="#novidades">Novidades</a><a href="#feminino">Feminino</a><a href="#masculino">Masculino</a><a href="#acessorios">Acessórios</a><a href="#sale">Sale</a><a href="admin.html">Painel</a>
+    </nav>
+    <div class="actions"><button aria-label="Pesquisar">⌕</button><button aria-label="Minha conta">♙</button><button class="bag" id="cart-button" aria-label="Abrir sacola">Sacola <b id="bag-count">0</b></button></div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">COLEÇÃO PRIMAVERA / VERÃO 26</p><h1>Vista o que<br><em>te move.</em></h1><p class="hero-text">Peças que encontram o seu ritmo — entre o essencial e o extraordinário.</p><a class="button light" href="#novidades">Descobrir coleção <span>↗</span></a></div>
+      <div class="hero-image"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=85" alt="Modelo com look em tom neutro" /><p>editorial 01 / 06</p></div>
+    </section>
+
+    <section class="categories" id="feminino"><div class="section-head"><p class="eyebrow">ESCOLHA SEU UNIVERSO</p><h2>Feito para <em>cada versão</em> sua.</h2></div><div class="category-grid">
+      <a href="#novidades" class="category tall"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80" alt="Moda feminina"/><span>Feminino <i>→</i></span></a>
+      <a href="#masculino" class="category"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=900&q=80" alt="Moda masculina"/><span>Masculino <i>→</i></span></a>
+      <a href="#acessorios" class="category"><img src="https://images.unsplash.com/photo-1509319117193-57bab727e09d?auto=format&fit=crop&w=900&q=80" alt="Acessórios"/><span>Acessórios <i>→</i></span></a>
+    </div></section>
+
+    <section class="products" id="novidades"><div class="section-head row"><div><p class="eyebrow">RECÉM-CHEGADOS</p><h2>Peças para agora.</h2></div><a href="#" class="text-link">Ver tudo <span>→</span></a></div><div class="product-grid" id="product-grid"></div></section>
+
+    <section class="statement" id="masculino"><div><p class="eyebrow">A NOSSA ESSÊNCIA</p><h2>Menos excesso.<br>Mais <em>expressão.</em></h2></div><p>Desenhamos um guarda-roupa que não pede ocasião. Matérias honestas, formas precisas e detalhes para durar além das tendências.</p><a class="button dark" href="#">Conheça a ADK MODAS <span>↗</span></a></section>
+
+    <section class="editorial" id="acessorios"><img src="https://images.unsplash.com/photo-1506629905607-d405b7a30db9?auto=format&fit=crop&w=1500&q=85" alt="Pessoa caminhando em cidade ensolarada"/><div class="editorial-card"><p class="eyebrow">ADK STORIES</p><h2>O verão<br>é um estado de <em>espírito.</em></h2><a class="text-link" href="#">Ler editorial <span>→</span></a></div></section>
+
+    <section class="newsletter" id="sale"><p class="eyebrow">DO NOSSO MUNDO PARA O SEU</p><h2>Uma dose de<br><em>inspiração</em>, no seu e-mail.</h2><form><input type="email" placeholder="Seu melhor e-mail" aria-label="Seu melhor e-mail" required><button type="submit">Inscrever-se <span>→</span></button></form><p class="fine">Ao se inscrever, você concorda com nossa política de privacidade.</p></section>
+  </main>
+  <footer><a class="brand" href="#inicio">ADK MODAS<span>.</span></a><div class="footer-links"><div><b>Atendimento</b><a href="#">Fale conosco</a><a href="#">Trocas e devoluções</a><a href="#">Perguntas frequentes</a></div><div><b>Institucional</b><a href="#">Sobre a ADK MODAS</a><a href="#">Lojas</a><a href="#">Trabalhe conosco</a></div><div><b>Siga a ADK MODAS</b><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">TikTok</a></div></div><div class="footer-bottom"><span>© 2026 ADK MODAS. TODOS OS DIREITOS RESERVADOS.</span><span>BRASIL / PT</span></div></footer>
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true"><div class="cart-head"><h2>Sua sacola <span id="cart-items-label">0 itens</span></h2><button id="close-cart" aria-label="Fechar sacola">×</button></div><div class="cart-products" id="cart-products"><p class="empty-cart">Sua sacola está vazia.</p></div><div class="cart-footer"><div class="cart-total"><span>Subtotal</span><strong id="cart-total">R$ 0,00</strong></div><small>Frete calculado na próxima etapa.</small><button class="checkout-button" id="checkout-button" disabled>Ir para pagamento →</button></div></aside><div class="cart-backdrop" id="cart-backdrop"></div>
+  <dialog id="checkout-dialog"><div class="checkout"><button class="checkout-close" id="close-checkout" aria-label="Fechar">×</button><p class="eyebrow">FINALIZAR PEDIDO</p><h2>Pagamento seguro.</h2><p class="checkout-intro">Você será direcionado ao Mercado Pago para escolher Pix, cartão ou boleto e concluir a compra.</p><button class="checkout-button" id="place-order">Continuar para o Mercado Pago <span id="checkout-total">R$ 0,00</span></button></div></dialog>
+  <aside class="toast" id="toast">Adicionado à sua sacola <span>✓</span></aside>
+  <link rel="stylesheet" href="cart.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
